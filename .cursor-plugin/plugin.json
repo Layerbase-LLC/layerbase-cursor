@@ -1,0 +1,14 @@
+{
+  "name": "layerbase",
+  "displayName": "Layerbase",
+  "version": "1.0.0",
+  "license": "MIT",
+  "description": "Create cloud databases, run queries and test schema changes on a separate branch with Layerbase.",
+  "author": { "name": "Layerbase, LLC", "email": "support@layerbase.com" },
+  "homepage": "https://layerbase.com/docs/mcp",
+  "repository": "https://github.com/Layerbase-LLC/layerbase-cursor",
+  "logo": "assets/logo.svg",
+  "category": "developer-tools",
+  "keywords": ["database", "mcp", "postgresql", "mysql", "redis", "branching", "layerbase"],
+  "mcpServers": "./mcp.json"
+}

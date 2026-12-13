@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "layerbase": {
+      "type": "http",
+      "url": "https://layerbase.com/api/mcp"
+    }
+  }
+}
